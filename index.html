@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script defer src="./App.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <div class="input-section">
+                <div class="card budget-card">
+                    <h2>Budget</h2>
+                    <input type="number" id="budget-amount" placeholder="Enter Total Amount">
+                    <button id="set-budget-btn">Set Budget</button>
+                    <p class="error" id="budget-error"></p>
+                </div>
+
+                <div class="card expenses-card">
+                    <h2>Expenses</h2>
+                    <input type="text" id="expense-title" placeholder="Enter Title of Product">
+                    <input type="number" id="expense-cost" placeholder="Enter Cost of Product">
+                    <button id="check-amount-btn">Check Amount</button>
+                    <p class="error" id="expense-error"></p>
+                </div>
+            </div>
+
+            <div class="summary-bar">
+                <div class="summary-item">
+                    <h4>Total Budget</h4>
+                    <p id="total-budget">100</p>
+                </div>
+                <div class="summary-item">
+                    <h4>Expenses</h4>
+                    <p id="total-expenses">100</p>
+                </div>
+                <div class="summary-item">
+                    <h4>Balance</h4>
+                    <p id="total-balance">0</p>
+                </div>
+            </div>
+
+            <div class="expense-list-container">
+                <h3>Expense List</h3>
+                <div class="expense-list-titles">
+                    <!-- <span>Product Title</span>
+                    <span>Cost</span>
+                    <span>Actions</span> -->
+                </div>
+                <div class="expense-list" id="expense-list">
+                    <div class="list-item" data-id="default-1">
+                        <div class="expense-bar"></div>
+                        <span class="product-title">net recharge</span>
+                        <span class="product-cost">90.00</span>
+                        <div class="action-buttons">
+                            <i class="fa-regular fa-pen-to-square edit"></i>
+                            <i class="fa-regular fa-trash-can delete"></i>
+                        </div>
+                    </div>
+                    <div class="list-item" data-id="default-2">
+                        <div class="expense-bar"></div>
+                        <span class="product-title">Samosa</span>
+                        <span class="product-cost">10.00</span>
+                        <div class="action-buttons">
+                            <i class="fa-regular fa-pen-to-square edit"></i>
+                            <i class="fa-regular fa-trash-can delete"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+</body>
+</html>
